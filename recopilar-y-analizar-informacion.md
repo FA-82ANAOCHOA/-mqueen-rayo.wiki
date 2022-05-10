@@ -1,0 +1,2 @@
+Un coche eléctrico es un automóvil propulsado por uno o más motores eléctricos, usando energía eléctrica almacenada normalmente en baterías recargables. Los motores eléctricos proporcionan a los automóviles eléctricos un motor instantáneo, proporcionando una aceleración rápida desde parado y continua.
+características:El coche eléctrico cuenta con motores silenciosos y no emite vibraciones perceptibles. Influye, por supuesto, el hecho de que no cuenta con tubo de escape. No emite ningún sonido mecánico. Por todo ello, se caracteriza por una conducción suave y agradable.
