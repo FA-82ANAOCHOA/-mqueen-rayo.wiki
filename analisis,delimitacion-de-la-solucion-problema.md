@@ -1,0 +1,1 @@
+Realizaremos un vehículo eléctrico con algunos materiales reciclables que nos ayudaran a entender como funcionan estos carros y como ayudan en el medio ambiente es un proyecto escolar y puede ser una idea para planes futuros en la humanidad
