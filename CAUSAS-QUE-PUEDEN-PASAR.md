@@ -1,0 +1,2 @@
+1-UNA posible causa es qué pude haber desempleo pues las industrias de carros a gasolina van a caer en quiebra por que va haber mas mercado para las industrias tecnológicas.
+2-QUE la economía puede bajar llaqué el petróleo se mueve mucho por todo el mundo 
