@@ -1,1 +1,1 @@
-que en Medellín se presenta mucha contaminación debido a los autos con combustible(gasolina).
+Que en Medellín se presenta mucha contaminación debido a los autos con combustible(gasolina).Que en Medellín los recursos son muy limitados y no hay tantas recargas de estos automóviles, la gente ha dañado mucho el medio ambiente debido a lo que tiran en la calle y ya que los únicos transportes que tienen trabajan a gasolina
