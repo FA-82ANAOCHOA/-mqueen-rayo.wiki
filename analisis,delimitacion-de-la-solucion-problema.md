@@ -1,1 +1,2 @@
 Realizaremos un vehículo eléctrico con algunos materiales reciclables que nos ayudaran a entender como funcionan estos carros y como ayudan en el medio ambiente es un proyecto escolar y puede ser una idea para planes futuros en la humanidad. Y esto ayudara a que la personas tomen conciencia de el daño que le estamos ocasionando al medio ambiente.
+Pues esta va desde que el ambiente el aire a cambiado desde el suelo hasta la atmosfera y nos hacemos daños a nosotros mismos. 
